@@ -1,6 +1,7 @@
 # Shelf Life of Internet Trends
 
 A data science project analyzing how internet trends emerge, reach peak popularity, and decline over time using historical Wikipedia pageview data.
+[link}(https://archittguptao7.github.io/Trend-Analyzer/standalone.html)
 
 ## Overview
 
